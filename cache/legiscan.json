@@ -882,6 +882,126 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0019.pdf",
    "fiscal_url": ""
+  },
+  "2164605": {
+   "bill_id": 2164605,
+   "change_hash": "76c1c8a44fa4594339c77f4b472afc5b",
+   "number": "HB0023",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales and use tax exemptions.",
+   "description": "As introduced, increases from $100 to $170 the price per item of clothing exempt from the sales and use tax during the annual sales tax holiday. - Amends TCA Title 67, Chapter 6.",
+   "subjects": [
+    "Taxes, Exemption and Credits"
+   ],
+   "status": 1,
+   "introduced": "2026-11-30",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-11-30",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "William Lamberth",
+     "party": "R",
+     "district": "HD-044",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0023.pdf",
+   "fiscal_url": ""
+  },
+  "2164614": {
+   "bill_id": 2164614,
+   "change_hash": "05620b107c00dc7087196c96e4d023f0",
+   "number": "HB0024",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 13 and Title 68, relative to data centers.",
+   "description": "As introduced, enacts the \"Protect Agriculture Over A.I. Act\"; prohibits governmental entities from exercising their zoning or permitting authority to authorize the construction, operation, or expansion of a data center onto federally designated farmland. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 13 and Title 68.",
+   "subjects": [
+    "Zoning"
+   ],
+   "status": 1,
+   "introduced": "2026-11-30",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-11-30",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Justin Jones",
+     "party": "D",
+     "district": "HD-052",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0024.pdf",
+   "fiscal_url": ""
+  },
+  "2164626": {
+   "bill_id": 2164626,
+   "change_hash": "3158139079ef1d0a975cdacacea83c53",
+   "number": "HB0021",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 47, Chapter 18, Part 1, relative to algorithmic pricing.",
+   "description": "As introduced, prohibits an entity from setting the price of a specific good or service using personalized algorithmic pricing; designates a violation as an unfair or deceptive act or practice affecting trade or commerce in violation of the Tennessee Consumer Protection Act of 1977; exempts certain entities from the prohibition. - Amends TCA Title 47, Chapter 18, Part 1.",
+   "subjects": [
+    "Consumer Protection"
+   ],
+   "status": 1,
+   "introduced": "2026-11-30",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-11-30",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "John Clemmons",
+     "party": "D",
+     "district": "HD-055",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0021.pdf",
+   "fiscal_url": ""
+  },
+  "2164637": {
+   "bill_id": 2164637,
+   "change_hash": "266ac857b43a24e37e9d24f0b7f7243f",
+   "number": "HB0022",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 7; Title 55; Title 65 and Title 67, relative to autonomous vehicles.",
+   "description": "As introduced, requires the owner of an automated-driving-system-operated vehicle operated on streets and highways in this state with the automated driving system engaged to register and procure a Tennessee certificate of registration and registration plate for the vehicle and pay the same fees as are required by present law with reference to conventionally operated vehicles. - Amends TCA Title 7; Title 55; Title 65 and Title 67.",
+   "subjects": [
+    "Motor Vehicles, Titling and Registration"
+   ],
+   "status": 1,
+   "introduced": "2026-11-30",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-11-30",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "John Clemmons",
+     "party": "D",
+     "district": "HD-055",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0022.pdf",
+   "fiscal_url": ""
   }
  }
 }
