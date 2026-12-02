@@ -1002,6 +1002,96 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0022.pdf",
    "fiscal_url": ""
+  },
+  "2164708": {
+   "bill_id": 2164708,
+   "change_hash": "5baef833d11574fca926865e140eda59",
+   "number": "HB0025",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, Part 3, relative to sales and use tax exemptions.",
+   "description": "As introduced, exempts from the sales and use tax the retail sale of infant formula and diapers and wipes designed to be used by infants and children. - Amends TCA Title 67, Chapter 6, Part 3.",
+   "subjects": [
+    "Taxes, Exemption and Credits"
+   ],
+   "status": 1,
+   "introduced": "2026-12-01",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-01",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Greg Martin",
+     "party": "R",
+     "district": "HD-026",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0025.pdf",
+   "fiscal_url": ""
+  },
+  "2164710": {
+   "bill_id": 2164710,
+   "change_hash": "6f54af6a3d94d0576b372993499fdc45",
+   "number": "HB0026",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 55, Chapter 17 and Title 62, Chapter 19, relative to auctions of motor vehicles.",
+   "description": "As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license from June 30, 2027, to June 30, 2029. - Amends TCA Title 55, Chapter 17 and Title 62, Chapter 19.",
+   "subjects": [
+    "Motor Vehicles"
+   ],
+   "status": 1,
+   "introduced": "2026-12-01",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-01",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Jake McCalmon",
+     "party": "R",
+     "district": "HD-063",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0026.pdf",
+   "fiscal_url": ""
+  },
+  "2164733": {
+   "bill_id": 2164733,
+   "change_hash": "26ec85938e9f8df793fd7ca67adad45c",
+   "number": "HB0027",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, relative to data centers.",
+   "description": "As introduced, enacts the \"No Blank Checks for Data Centers Act.\" - Amends TCA Title 67.",
+   "subjects": [
+    "Taxes"
+   ],
+   "status": 1,
+   "introduced": "2026-12-01",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-01",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Aftyn Behn",
+     "party": "D",
+     "district": "HD-051",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0027.pdf",
+   "fiscal_url": ""
   }
  }
 }
