@@ -525,7 +525,7 @@
   },
   "2163641": {
    "bill_id": 2163641,
-   "change_hash": "22f6d35f465da0794940ce7b61d20ef0",
+   "change_hash": "9d9c3d9ac7cb88a18ed9365ff7f760c0",
    "number": "HB0010",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
    "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
@@ -534,8 +534,8 @@
    ],
    "status": 1,
    "introduced": "2026-11-17",
-   "last_action": "Filed for introduction",
-   "last_action_date": "2026-11-17",
+   "last_action": "Sponsor(s) Added.",
+   "last_action_date": "2026-12-02",
    "in_committee": false,
    "signed": false,
    "committee": "",
@@ -546,6 +546,20 @@
      "district": "HD-051",
      "type": 1,
      "order": 1
+    },
+    {
+     "name": "Ronnie Glynn",
+     "party": "D",
+     "district": "HD-067",
+     "type": 2,
+     "order": 2
+    },
+    {
+     "name": "Shaundelle Brooks",
+     "party": "D",
+     "district": "HD-060",
+     "type": 2,
+     "order": 3
     }
    ],
    "same_as": "",
