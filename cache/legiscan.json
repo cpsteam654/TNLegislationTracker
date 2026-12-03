@@ -1092,6 +1092,36 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0027.pdf",
    "fiscal_url": ""
+  },
+  "2165780": {
+   "bill_id": 2165780,
+   "change_hash": "edc90fb96297e7af6d1498f1d048f565",
+   "number": "SB0009",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 55, Chapter 17 and Title 62, Chapter 19, relative to auctions of motor vehicles.",
+   "description": "As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license from June 30, 2027, to June 30, 2029. - Amends TCA Title 55, Chapter 17 and Title 62, Chapter 19.",
+   "subjects": [
+    "Motor Vehicles"
+   ],
+   "status": 1,
+   "introduced": "2026-12-02",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-02",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Mark Pody",
+     "party": "R",
+     "district": "SD-017",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0009.pdf",
+   "fiscal_url": ""
   }
  }
 }

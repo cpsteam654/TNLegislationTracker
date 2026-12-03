@@ -40,8 +40,8 @@
   {
    "key": "HB0026",
    "house_bill": "HB 26",
-   "senate_bill": "",
-   "bill_numbers": "HB 26",
+   "senate_bill": "SB 9",
+   "bill_numbers": "HB 26 / SB 9",
    "title": "Extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles…",
    "subject": "Motor Vehicles",
    "summary": "As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license from June 30, 2027, to June 30, 2029. - Amends TCA Title 55, Chapter 17 and Title 62, Chapter 19.",
@@ -55,19 +55,19 @@
    "house_party": "R",
    "house_cosponsors": "",
    "house_cosponsor_ids": "",
-   "senate_sponsor": "",
-   "senate_sponsor_id": "",
-   "senate_party": "",
+   "senate_sponsor": "Mark Pody",
+   "senate_sponsor_id": "S17",
+   "senate_party": "R",
    "sponsor_party": "Republican",
-   "companion": "No Senate companion yet",
+   "companion": "Companion filed",
    "status": "Filed for introduction",
    "stage": "Filed",
    "filed_date": "2026-12-01",
    "last_action": "Filed for introduction",
-   "last_action_date": "2026-12-01",
+   "last_action_date": "2026-12-02",
    "fiscal_note": "Not yet available",
    "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0026&ga=115",
-   "senate_url": "",
+   "senate_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0009&ga=115",
    "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0026.pdf",
    "hearing_committee": "",
    "hearing_date": "",
@@ -1192,7 +1192,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-02T18:08:54.759Z"
+   "value": "2026-12-03T17:13:53.708Z"
   }
  ]
 }
