@@ -1,6 +1,43 @@
 {
  "rows": [
   {
+   "key": "HB0028",
+   "house_bill": "HB 28",
+   "senate_bill": "",
+   "bill_numbers": "HB 28",
+   "title": "Adds the fiscal review committee, government operations committee, speaker of the senate, and…",
+   "subject": "Education, Higher",
+   "summary": "As introduced, adds the fiscal review committee, government operations committee, speaker of the senate, and speaker of the house of representatives to the comptroller of the treasury and governor from which written approval must first be obtained before a settlement exceeding $25,000 may be entered in any civil litigation filed against a public institution of higher education. - Amends TCA Title 20; Title 29 and Title 49.",
+   "caption": "AN ACT to amend Tennessee Code Annotated, Title 20; Title 29 and Title 49, relative to civil settlements.",
+   "topics": "Education",
+   "primary_topic": "Education",
+   "cps_focus": "",
+   "cps_note": "",
+   "house_sponsor": "Charlie Baum",
+   "house_sponsor_id": "H37",
+   "house_party": "R",
+   "house_cosponsors": "",
+   "house_cosponsor_ids": "",
+   "senate_sponsor": "",
+   "senate_sponsor_id": "",
+   "senate_party": "",
+   "sponsor_party": "Republican",
+   "companion": "No Senate companion yet",
+   "status": "Filed for introduction",
+   "stage": "Filed",
+   "filed_date": "2026-12-03",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-03",
+   "fiscal_note": "Not yet available",
+   "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0028&ga=115",
+   "senate_url": "",
+   "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0028.pdf",
+   "hearing_committee": "",
+   "hearing_date": "",
+   "hearing_time": "",
+   "hearing_room": ""
+  },
+  {
    "key": "HB0025",
    "house_bill": "HB 25",
    "senate_bill": "",
@@ -1192,7 +1229,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-03T22:04:28.080Z"
+   "value": "2026-12-04T11:30:02.026Z"
   }
  ]
 }
