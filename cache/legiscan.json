@@ -525,7 +525,7 @@
   },
   "2163641": {
    "bill_id": 2163641,
-   "change_hash": "9d9c3d9ac7cb88a18ed9365ff7f760c0",
+   "change_hash": "9000fdd31ef2c1a3b935406c88bde09f",
    "number": "HB0010",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
    "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
@@ -569,7 +569,7 @@
   },
   "2163646": {
    "bill_id": 2163646,
-   "change_hash": "f0c67013668ef5c7136022dd6b28adbe",
+   "change_hash": "c97a64cb1a97e758be95a0951047c0c5",
    "number": "HB0011",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 36; Title 39 and Title 40, relative to sexual offenses.",
    "description": "As introduced, expands the definition of \"mentally incapacitated\" in regard to certain sexual offenses to include a person who is rendered temporarily incapable of consenting, or of appraising, understanding, or controlling the person's conduct due to the influence of alcohol, a narcotic, anesthetic, or other substance or combination of substances regardless of whether the person consumed the substance voluntarily or it was administered to the person without the person's knowledge or consent. - Amends TCA Title 36; Title 39 and Title 40.",
@@ -1165,6 +1165,200 @@
    "same_as": "",
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0028.pdf",
+   "fiscal_url": ""
+  },
+  "2166348": {
+   "bill_id": 2166348,
+   "change_hash": "0744c7ae3354bbc6baa361042ea8fe48",
+   "number": "HB0030",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 38 and Section 49-7-118, relative to commissioned police officers on college and university campuses.",
+   "description": "As introduced, requires an annual training pay bonus supplement for eligible campus police officers and public safety officers in the amount of $800. - Amends TCA Title 4; Title 38 and Section 49-7-118.",
+   "subjects": [
+    "Law Enforcement"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Michael Hale",
+     "party": "R",
+     "district": "HD-040",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0030.pdf",
+   "fiscal_url": ""
+  },
+  "2166354": {
+   "bill_id": 2166354,
+   "change_hash": "3341e8904d6c526c1216722bb7893b2a",
+   "number": "HB0032",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 5; Title 6; Title 7; Title 15; Title 20 and Title 49, relative to the No Pride Flag or Month Act.",
+   "description": "As introduced, enacts the \"No Pride Flag or Month Act.\" - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 15; Title 20 and Title 49.",
+   "subjects": [
+    "Holidays and Days of Special Observance"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Gino Bulso",
+     "party": "R",
+     "district": "HD-061",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0032.pdf",
+   "fiscal_url": ""
+  },
+  "2166362": {
+   "bill_id": 2166362,
+   "change_hash": "87ab6f6dfd92b43f78520cbbfb5da538",
+   "number": "SB0011",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 36; Title 39 and Title 40, relative to sexual offenses.",
+   "description": "As introduced, expands the definition of \"mentally incapacitated\" in regard to certain sexual offenses to include a person who is rendered temporarily incapable of consenting, or of appraising, understanding, or controlling the person's conduct due to the influence of alcohol, a narcotic, anesthetic, or other substance or combination of substances regardless of whether the person consumed the substance voluntarily or it was administered to the person without the person's knowledge or consent. - Amends TCA Title 36; Title 39 and Title 40.",
+   "subjects": [
+    "Sexual Offenses"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Charlane Oliver",
+     "party": "D",
+     "district": "SD-019",
+     "type": 1,
+     "order": 1
+    },
+    {
+     "name": "Heidi Campbell",
+     "party": "D",
+     "district": "SD-020",
+     "type": 2,
+     "order": 2
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0011.pdf",
+   "fiscal_url": ""
+  },
+  "2166372": {
+   "bill_id": 2166372,
+   "change_hash": "9c1e9140b930068c2751f962af7141b7",
+   "number": "HB0029",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49 and Title 71, relative to food assistance.",
+   "description": "As introduced, requires the department to apply for federal grants and other federal funds available to the state through the federal summer electronic benefits transfer (SEBT) program during any year in which the program is offered for the purpose of providing nutrition assistance through SEBT during the summer months for each eligible child. - Amends TCA Title 49 and Title 71.",
+   "subjects": [
+    "Human Services, Dept. of"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Michael Hale",
+     "party": "R",
+     "district": "HD-040",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0029.pdf",
+   "fiscal_url": ""
+  },
+  "2166380": {
+   "bill_id": 2166380,
+   "change_hash": "c1ac9d80c4a2170a397d81969e84a902",
+   "number": "HB0031",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales and use tax exemptions.",
+   "description": "As introduced, exempts the sale of food and food ingredients from the sales and use tax if sold between 12:01 a.m. on July 1 of each year and 11:59 p.m. on September 30 of each year. - Amends TCA Title 67, Chapter 6.",
+   "subjects": [
+    "Taxes, Exemption and Credits"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Michael Hale",
+     "party": "R",
+     "district": "HD-040",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0031.pdf",
+   "fiscal_url": ""
+  },
+  "2166398": {
+   "bill_id": 2166398,
+   "change_hash": "45e4c61081d621d21f803fa2c9dc8159",
+   "number": "SB0010",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
+   "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
+   "subjects": [
+    "Taxes"
+   ],
+   "status": 1,
+   "introduced": "2026-12-07",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-07",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Charlane Oliver",
+     "party": "D",
+     "district": "SD-019",
+     "type": 1,
+     "order": 1
+    },
+    {
+     "name": "Heidi Campbell",
+     "party": "D",
+     "district": "SD-020",
+     "type": 2,
+     "order": 2
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0010.pdf",
    "fiscal_url": ""
   }
  }
