@@ -1360,6 +1360,66 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0010.pdf",
    "fiscal_url": ""
+  },
+  "2166651": {
+   "bill_id": 2166651,
+   "change_hash": "2966a6bad1ff92aed546594b56fcc5fb",
+   "number": "SB0012",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to educators.",
+   "description": "As introduced, restricts, to only those existing educators who spend at least 50 percent of the school year providing classroom instruction to students at school sites, the pool of existing educators eligible to receive a salary increase from any portion of an increase in the base funding amount restricted by act of the general assembly for the sole purpose of providing salary increases to existing educators. - Amends TCA Title 49.",
+   "subjects": [
+    "Tennessee Investment in Student Achievement (TISA)"
+   ],
+   "status": 1,
+   "introduced": "2026-12-08",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-08",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Todd Gardenhire",
+     "party": "R",
+     "district": "SD-010",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0012.pdf",
+   "fiscal_url": ""
+  },
+  "2166666": {
+   "bill_id": 2166666,
+   "change_hash": "90f8d293f6d62a81bc84ae37b0fb8497",
+   "number": "SB0013",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 18; Title 29 and Title 66, relative to attorney's fees.",
+   "description": "As introduced, requires, in order to recover attorney's fees in an action for noncompliance by a tenant under the Uniform Residential Landlord and Tenant Act, a court to enter an order imposing the attorney's fees and finding that the amount imposed is reasonable; prohibits imposition of attorney's fees in such circumstances without a court order. - Amends TCA Title 18; Title 29 and Title 66.",
+   "subjects": [
+    "Landlord and Tenant"
+   ],
+   "status": 1,
+   "introduced": "2026-12-08",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-08",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Todd Gardenhire",
+     "party": "R",
+     "district": "SD-010",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0013.pdf",
+   "fiscal_url": ""
   }
  }
 }
