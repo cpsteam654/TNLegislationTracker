@@ -525,7 +525,7 @@
   },
   "2163641": {
    "bill_id": 2163641,
-   "change_hash": "9000fdd31ef2c1a3b935406c88bde09f",
+   "change_hash": "c580b4fb6dbb1b9e7036299e0056adcd",
    "number": "HB0010",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
    "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
@@ -535,7 +535,7 @@
    "status": 1,
    "introduced": "2026-11-17",
    "last_action": "Sponsor(s) Added.",
-   "last_action_date": "2026-12-02",
+   "last_action_date": "2026-12-09",
    "in_committee": false,
    "signed": false,
    "committee": "",
@@ -548,16 +548,16 @@
      "order": 1
     },
     {
-     "name": "Ronnie Glynn",
+     "name": "Shaundelle Brooks",
      "party": "D",
-     "district": "HD-067",
+     "district": "HD-060",
      "type": 2,
      "order": 2
     },
     {
-     "name": "Shaundelle Brooks",
+     "name": "Ronnie Glynn",
      "party": "D",
-     "district": "HD-060",
+     "district": "HD-067",
      "type": 2,
      "order": 3
     }
@@ -1049,7 +1049,7 @@
   },
   "2164710": {
    "bill_id": 2164710,
-   "change_hash": "2ad967d467ee791ed6e80e9fd216dae6",
+   "change_hash": "9dc2a384fe3baf97033f9cb62c41a05b",
    "number": "HB0026",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 55, Chapter 17 and Title 62, Chapter 19, relative to auctions of motor vehicles.",
    "description": "As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license from June 30, 2027, to June 30, 2029. - Amends TCA Title 55, Chapter 17 and Title 62, Chapter 19.",
@@ -1058,8 +1058,8 @@
    ],
    "status": 1,
    "introduced": "2026-12-01",
-   "last_action": "Filed for introduction",
-   "last_action_date": "2026-12-01",
+   "last_action": "Sponsor(s) Added.",
+   "last_action_date": "2026-12-09",
    "in_committee": false,
    "signed": false,
    "committee": "",
@@ -1070,6 +1070,13 @@
      "district": "HD-063",
      "type": 1,
      "order": 1
+    },
+    {
+     "name": "Kelly Keisling",
+     "party": "R",
+     "district": "HD-038",
+     "type": 2,
+     "order": 2
     }
    ],
    "same_as": "",
@@ -1419,6 +1426,156 @@
    "same_as": "",
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0013.pdf",
+   "fiscal_url": ""
+  },
+  "2166880": {
+   "bill_id": 2166880,
+   "change_hash": "d5d0b7b3c3934bed575aa8a50ae4dfde",
+   "number": "HB0034",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 29, Chapter 20; Title 37 and Title 49, relative to tort liability.",
+   "description": "As introduced, enacts the \"Tennessee Student Sexual Abuse and Institutional Accountability Act,\" which removes the immunity from suit of a local education agency under certain circumstances related to child sexual abuse and grossly negligent, reckless, or intentional conduct by the local education agency; allows a minor student to bring a civil action against an individual under certain circumstances. - Amends TCA Title 29, Chapter 20; Title 37 and Title 49.",
+   "subjects": [
+    "Tort Liability and Reform"
+   ],
+   "status": 1,
+   "introduced": "2026-12-09",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-09",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Jake McCalmon",
+     "party": "R",
+     "district": "HD-063",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0034.pdf",
+   "fiscal_url": ""
+  },
+  "2166885": {
+   "bill_id": 2166885,
+   "change_hash": "829f2d0ed2032e4fe1a378ebc0ba307a",
+   "number": "HB0033",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 38 and Title 39, relative to retired law enforcement officers.",
+   "description": "As introduced, expands the retired officers who are eligible to carry a firearm to include retired part-time police officers, temporary police officers, reserve police officers, and auxiliary police officers who meet certain qualifications. - Amends TCA Title 38 and Title 39.",
+   "subjects": [
+    "Firearms and Ammunition"
+   ],
+   "status": 1,
+   "introduced": "2026-12-09",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-09",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Jake McCalmon",
+     "party": "R",
+     "district": "HD-063",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0033.pdf",
+   "fiscal_url": ""
+  },
+  "2166918": {
+   "bill_id": 2166918,
+   "change_hash": "b28afa66c708a523aab7f8f5a4d49aef",
+   "number": "HB0037",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 5, relative to property cleanup.",
+   "description": "As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanitary condition on a person's real property by publication or personal delivery if notice by mail is unsuccessful. - Amends TCA Title 5.",
+   "subjects": [
+    "County Government"
+   ],
+   "status": 1,
+   "introduced": "2026-12-09",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-09",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Tom Stinnett",
+     "party": "R",
+     "district": "HD-020",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0037.pdf",
+   "fiscal_url": ""
+  },
+  "2166926": {
+   "bill_id": 2166926,
+   "change_hash": "3a20e08bbff7775577ac8b7e2fdb1476",
+   "number": "HB0036",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4, Chapter 21, relative to discrimination.",
+   "description": "As introduced, enacts the \"Banning Bostock Act.\" - Amends TCA Title 4, Chapter 21.",
+   "subjects": [
+    "Sex Discrimination"
+   ],
+   "status": 1,
+   "introduced": "2026-12-09",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-09",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Gino Bulso",
+     "party": "R",
+     "district": "HD-061",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0036.pdf",
+   "fiscal_url": ""
+  },
+  "2166936": {
+   "bill_id": 2166936,
+   "change_hash": "e49c378a8b47eeacb43c45636c13bcfd",
+   "number": "HB0035",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales and use tax exemptions.",
+   "description": "As introduced, requires dealers of abortion-inducing drugs with no physical presence in this state to register with the department of revenue to collect and remit sales and use tax if the dealer makes any sale in any amount to a consumer in Tennessee through any means during the previous twelve-month period; makes other related revisions. - Amends TCA Title 67, Chapter 6.",
+   "subjects": [
+    "Taxes, Sales"
+   ],
+   "status": 1,
+   "introduced": "2026-12-09",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-09",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Gino Bulso",
+     "party": "R",
+     "district": "HD-061",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0035.pdf",
    "fiscal_url": ""
   }
  }
