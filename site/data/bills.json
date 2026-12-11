@@ -1,6 +1,43 @@
 {
  "rows": [
   {
+   "key": "HB0038",
+   "house_bill": "HB 38",
+   "senate_bill": "",
+   "bill_numbers": "HB 38",
+   "title": "Prohibits an LEA from enrolling full-time students in a virtual school established by the LEA…",
+   "subject": "Local Education Agencies",
+   "summary": "As introduced, prohibits an LEA from enrolling full-time students in a virtual school established by the LEA if the student resides outside the geographic boundaries of the LEA; requires an LEA that has established a virtual school to notify in writing the parents and legal guardians of full-time virtual school students of the prohibition and to inform them of the other educational options available to their student. - Amends TCA Title 49.",
+   "caption": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to virtual schools.",
+   "topics": "Education",
+   "primary_topic": "Education",
+   "cps_focus": "",
+   "cps_note": "",
+   "house_sponsor": "Scott Cepicky",
+   "house_sponsor_id": "H64",
+   "house_party": "R",
+   "house_cosponsors": "",
+   "house_cosponsor_ids": "",
+   "senate_sponsor": "",
+   "senate_sponsor_id": "",
+   "senate_party": "",
+   "sponsor_party": "Republican",
+   "companion": "No Senate companion yet",
+   "status": "Filed for introduction",
+   "stage": "Filed",
+   "filed_date": "2026-12-10",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-10",
+   "fiscal_note": "Not yet available",
+   "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0038&ga=115",
+   "senate_url": "",
+   "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0038.pdf",
+   "hearing_committee": "",
+   "hearing_date": "",
+   "hearing_time": "",
+   "hearing_room": ""
+  },
+  {
    "key": "HB0033",
    "house_bill": "HB 33",
    "senate_bill": "",
@@ -1636,7 +1673,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-10T11:14:19.932Z"
+   "value": "2026-12-11T07:35:12.344Z"
   }
  ]
 }
