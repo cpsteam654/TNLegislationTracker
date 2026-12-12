@@ -3,12 +3,12 @@
   {
    "id": "latest",
    "status": "ok",
-   "message": "3 new and 0 updated bills",
-   "last_success": "2026-12-12T07:38:28.519Z",
-   "last_run": "2026-12-12T07:38:28.519Z",
-   "new_bills": 3,
+   "message": "0 new and 0 updated bills",
+   "last_success": "2026-12-12T09:19:07.196Z",
+   "last_run": "2026-12-12T09:19:07.196Z",
+   "new_bills": 0,
    "updated_bills": 0,
-   "queries": 6
+   "queries": 2
   }
  ]
 }
