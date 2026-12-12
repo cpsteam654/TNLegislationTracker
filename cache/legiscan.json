@@ -1550,10 +1550,10 @@
   },
   "2166936": {
    "bill_id": 2166936,
-   "change_hash": "e49c378a8b47eeacb43c45636c13bcfd",
+   "change_hash": "727f20b3f7391e8f43927f90b70c2b67",
    "number": "HB0035",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales and use tax exemptions.",
-   "description": "As introduced, requires dealers of abortion-inducing drugs with no physical presence in this state to register with the department of revenue to collect and remit sales and use tax if the dealer makes any sale in any amount to a consumer in Tennessee through any means during the previous twelve-month period; makes other related revisions. - Amends TCA Title 67, Chapter 6.",
+   "description": "As introduced, requires dealers of abortion-inducing drugs with no physical presence in this state to register with the department of revenue to collect and remit sales and use tax if the dealer makes any sale in any amount to a consumer in Tennessee through any means during the previous 12-month period; makes other related revisions. - Amends TCA Title 67, Chapter 6.",
    "subjects": [
     "Taxes, Sales"
    ],
@@ -1606,6 +1606,96 @@
    "same_as": "",
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0038.pdf",
+   "fiscal_url": ""
+  },
+  "2167508": {
+   "bill_id": 2167508,
+   "change_hash": "fc644999298ccc3099dc7b825b5543db",
+   "number": "SB0014",
+   "title": "AN ACT to amend Tennessee Code Annotated, Section 67-4-409, relative to transfers of realty.",
+   "description": "As introduced, requires half the revenue collected from recordation taxes be returned to the county in which the real property is located on a recurring basis; applies to transfers of real property on or after July 1, 2027. - Amends TCA Section 67-4-409.",
+   "subjects": [
+    "Taxes, Real Property"
+   ],
+   "status": 1,
+   "introduced": "2026-12-11",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-11",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Page Walley",
+     "party": "R",
+     "district": "SD-026",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0014.pdf",
+   "fiscal_url": ""
+  },
+  "2167531": {
+   "bill_id": 2167531,
+   "change_hash": "8463e2923a289113f019c23330056050",
+   "number": "SB0016",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, Part 3, relative to sales and use tax.",
+   "description": "As introduced, exempts qualified building materials purchased between July 1, 2027, and December 31, 2033, from sales and use tax if they are used in the construction of qualified facilities within the boundaries of an industrial development board with jurisdiction over a center city area. - Amends TCA Title 67, Chapter 6, Part 3.",
+   "subjects": [
+    "Taxes, Sales"
+   ],
+   "status": 1,
+   "introduced": "2026-12-11",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-11",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Paul Rose",
+     "party": "R",
+     "district": "SD-032",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0016.pdf",
+   "fiscal_url": ""
+  },
+  "2167553": {
+   "bill_id": 2167553,
+   "change_hash": "e47fa7b9ee3c9d34534f6f68beeceb4a",
+   "number": "SB0015",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 8 and Title 49, relative to higher education.",
+   "description": "As introduced, allows an educator to enroll in up to four courses per academic year at any public institution of higher education without having to pay tuition and fees. - Amends TCA Title 8 and Title 49.",
+   "subjects": [
+    "Teachers, Principals and School Personnel"
+   ],
+   "status": 1,
+   "introduced": "2026-12-11",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-11",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Page Walley",
+     "party": "R",
+     "district": "SD-026",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0015.pdf",
    "fiscal_url": ""
   }
  }
