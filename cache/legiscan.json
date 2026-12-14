@@ -525,7 +525,7 @@
   },
   "2163641": {
    "bill_id": 2163641,
-   "change_hash": "c580b4fb6dbb1b9e7036299e0056adcd",
+   "change_hash": "f2c4420d01361a783cdacb5cd44c3599",
    "number": "HB0010",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
    "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
@@ -560,6 +560,13 @@
      "district": "HD-067",
      "type": 2,
      "order": 3
+    },
+    {
+     "name": "Brett Windrow",
+     "party": "D",
+     "district": "HD-013",
+     "type": 2,
+     "order": 4
     }
    ],
    "same_as": "",

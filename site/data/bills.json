@@ -1163,8 +1163,8 @@
    "house_sponsor": "Aftyn Behn",
    "house_sponsor_id": "H51",
    "house_party": "D",
-   "house_cosponsors": "Shaundelle Brooks; Ronnie Glynn",
-   "house_cosponsor_ids": "H60; H67",
+   "house_cosponsors": "Shaundelle Brooks; Ronnie Glynn; Brett Windrow",
+   "house_cosponsor_ids": "H60; H67; H13",
    "senate_sponsor": "Charlane Oliver",
    "senate_sponsor_id": "S19",
    "senate_party": "D",
@@ -1784,7 +1784,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-14T05:37:41.225Z"
+   "value": "2026-12-14T07:36:32.735Z"
   }
  ]
 }
