@@ -1,6 +1,43 @@
 {
  "rows": [
   {
+   "key": "HB0039",
+   "house_bill": "HB 39",
+   "senate_bill": "",
+   "bill_numbers": "HB 39",
+   "title": "Designates a business's failure to post in a clear and conspicuous manner, or otherwise provide…",
+   "subject": "Consumer Protection",
+   "summary": "As introduced, designates a business's failure to post in a clear and conspicuous manner, or otherwise provide clear and conspicuous notice to a consumer, that a business does not accept cash payments before the consumer completes a transaction at a physical location or online for the purchase of a good or service for use at a physical location that does not accept cash as a violation of the Consumer Protection Act of 1977; makes other changes related to payment for the sale of goods or services. - Amends TCA Title 4; Title 9 and Title 47, Chapter 18.",
+   "caption": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 9 and Title 47, Chapter 18, relative to consumer protection.",
+   "topics": "Business & labor",
+   "primary_topic": "Business & labor",
+   "cps_focus": "",
+   "cps_note": "",
+   "house_sponsor": "Greg Martin",
+   "house_sponsor_id": "H26",
+   "house_party": "R",
+   "house_cosponsors": "",
+   "house_cosponsor_ids": "",
+   "senate_sponsor": "",
+   "senate_sponsor_id": "",
+   "senate_party": "",
+   "sponsor_party": "Republican",
+   "companion": "No Senate companion yet",
+   "status": "Filed for introduction",
+   "stage": "Filed",
+   "filed_date": "2026-12-14",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-14",
+   "fiscal_note": "Not yet available",
+   "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0039&ga=115",
+   "senate_url": "",
+   "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0039.pdf",
+   "hearing_committee": "",
+   "hearing_date": "",
+   "hearing_time": "",
+   "hearing_room": ""
+  },
+  {
    "key": "SB0014",
    "house_bill": "",
    "senate_bill": "SB 14",
@@ -1784,7 +1821,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-14T10:39:01.526Z"
+   "value": "2026-12-15T11:57:56.666Z"
   }
  ]
 }
