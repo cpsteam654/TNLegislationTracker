@@ -756,19 +756,19 @@
    "house_sponsor": "John Ray Clemmons",
    "house_sponsor_id": "H55",
    "house_party": "D",
-   "house_cosponsors": "",
-   "house_cosponsor_ids": "",
+   "house_cosponsors": "Michele Reneau",
+   "house_cosponsor_ids": "H27",
    "senate_sponsor": "",
    "senate_sponsor_id": "",
    "senate_party": "",
    "sponsor_party": "Democrat",
    "companion": "No Senate companion yet",
-   "status": "Filed for introduction",
+   "status": "Sponsor(s) Added.",
    "stage": "Filed",
    "filed_date": "2026-11-30",
-   "last_action": "Filed for introduction",
-   "last_action_date": "2026-11-30",
-   "fiscal_note": "Not yet available",
+   "last_action": "Sponsor(s) Added.",
+   "last_action_date": "2026-12-15",
+   "fiscal_note": "Posted on the TGA bill page",
    "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0021&ga=115",
    "senate_url": "",
    "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0021.pdf",
@@ -1821,7 +1821,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-15T16:41:46.506Z"
+   "value": "2026-12-16T07:21:55.229Z"
   }
  ]
 }
