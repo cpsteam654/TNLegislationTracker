@@ -525,7 +525,7 @@
   },
   "2163641": {
    "bill_id": 2163641,
-   "change_hash": "f2c4420d01361a783cdacb5cd44c3599",
+   "change_hash": "0a9869b21ae1110692d99bb2f3af74fb",
    "number": "HB0010",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
    "description": "As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
@@ -535,7 +535,7 @@
    "status": 1,
    "introduced": "2026-11-17",
    "last_action": "Sponsor(s) Added.",
-   "last_action_date": "2026-12-09",
+   "last_action_date": "2026-12-16",
    "in_committee": false,
    "signed": false,
    "committee": "",
@@ -567,6 +567,13 @@
      "district": "HD-013",
      "type": 2,
      "order": 4
+    },
+    {
+     "name": "Allie Phillips",
+     "party": "D",
+     "district": "HD-075",
+     "type": 2,
+     "order": 5
     }
    ],
    "same_as": "",
@@ -756,7 +763,7 @@
   },
   "2164194": {
    "bill_id": 2164194,
-   "change_hash": "4a1651819cd597ae1364bcbeec88ab20",
+   "change_hash": "cac38e44b462126d1babff59c8273014",
    "number": "HB0016",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 49 and Title 55, relative to school transportation.",
    "description": "As introduced, allows, as an alternative to undergoing an annual physical and mental examination, a school bus driver to verify to the local board of education that they possess a valid certificate issued by a medical examiner certified by the Federal Motor Carrier Safety Administration within the United States department of transportation signifying that the school bus driver is medically qualified to operate a commercial motor vehicle. - Amends TCA Title 49 and Title 55.",
@@ -782,7 +789,7 @@
    "same_as": "",
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0016.pdf",
-   "fiscal_url": ""
+   "fiscal_url": "https://www.capitol.tn.gov/Bills/115/Fiscal/HB0016.pdf"
   },
   "2164199": {
    "bill_id": 2164199,
@@ -1594,7 +1601,7 @@
   },
   "2167030": {
    "bill_id": 2167030,
-   "change_hash": "c323c0571bd2d77601824f92d4ca74cf",
+   "change_hash": "e7ae8a572d364101c117c904ee5ac31c",
    "number": "HB0038",
    "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to virtual schools.",
    "description": "As introduced, prohibits an LEA from enrolling full-time students in a virtual school established by the LEA if the student resides outside the geographic boundaries of the LEA; requires an LEA that has established a virtual school to notify in writing the parents and legal guardians of full-time virtual school students of the prohibition and to inform them of the other educational options available to their student. - Amends TCA Title 49.",
@@ -1740,6 +1747,456 @@
    "same_as": "",
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0039.pdf",
+   "fiscal_url": ""
+  },
+  "2169271": {
+   "bill_id": 2169271,
+   "change_hash": "05587620466a52834cf64602a6e00b98",
+   "number": "SB0018",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 44, relative to indemnification for destroyed animals.",
+   "description": "As introduced, bases indemnity payments for an animal that is destroyed by state order to prevent the spread of disease on the fair market value of the animal, subject to available funds; authorizes basing indemnity payments for an animal that is destroyed by federal order, or joint state and federal order, on federal standards and funding. - Amends TCA Title 44.",
+   "subjects": [
+    "Agriculture, Dept. of"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0018.pdf",
+   "fiscal_url": ""
+  },
+  "2169274": {
+   "bill_id": 2169274,
+   "change_hash": "dc9140c668a43d67e14e27168f44a4a9",
+   "number": "SB0021",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 2, relative to elections.",
+   "description": "As introduced, specifies that the reasonable period for candidates to remove signs, posters, or placards advocating their candidacy is two weeks after the election instead of three weeks. - Amends TCA Title 2.",
+   "subjects": [
+    "Election Laws"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0021.pdf",
+   "fiscal_url": ""
+  },
+  "2169284": {
+   "bill_id": 2169284,
+   "change_hash": "56fb7df39b3d93bbb31bcad2648c2fc9",
+   "number": "HB0040",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 62, Chapter 38; Title 63 and Title 68, relative to tattoos.",
+   "description": "As introduced, enacts the \"Tennessee Non-Laser Tattoo Removal Act.\" - Amends TCA Title 62, Chapter 38; Title 63 and Title 68.",
+   "subjects": [
+    "Tattoos and Piercings"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Aron Maberry",
+     "party": "R",
+     "district": "HD-068",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0040.pdf",
+   "fiscal_url": ""
+  },
+  "2169287": {
+   "bill_id": 2169287,
+   "change_hash": "e844247ea8a590618643e80b31422267",
+   "number": "SB0017",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49 and Title 55, relative to school transportation.",
+   "description": "As introduced, allows, as an alternative to undergoing an annual physical and mental examination, a school bus driver to verify to the local board of education that they possess a valid certificate issued by a medical examiner certified by the Federal Motor Carrier Safety Administration within the United States department of transportation signifying that the school bus driver is medically qualified to operate a commercial motor vehicle. - Amends TCA Title 49 and Title 55.",
+   "subjects": [
+    "School Transportation"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Ferrell Haile",
+     "party": "R",
+     "district": "SD-018",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0017.pdf",
+   "fiscal_url": "https://www.capitol.tn.gov/Bills/115/Fiscal/HB0016.pdf"
+  },
+  "2169296": {
+   "bill_id": 2169296,
+   "change_hash": "190e83811ebb27abcf842c34ecd546b5",
+   "number": "SB0019",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 4, relative to financial aid.",
+   "description": "As introduced, allows a student who was ineligible for the Tennessee HOPE scholarship as an entering freshman based on their high school grade point average or composite ACT score to regain their eligibility for the HOPE scholarship as a transfer student if the student meets certain requirements. - Amends TCA Title 49, Chapter 4.",
+   "subjects": [
+    "Lottery, Scholarships and Programs"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0019.pdf",
+   "fiscal_url": ""
+  },
+  "2169299": {
+   "bill_id": 2169299,
+   "change_hash": "22bdfe1b807296890c14fded2104d919",
+   "number": "SB0022",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 57, Chapter 7 and Title 63, Chapter 12, relative to the use of hemp-derived cannabinoid products within the practice of veterinary medicine.",
+   "description": "As introduced, permits a licensed veterinarian to prescribe, sell, or administer a hemp-derived cannabinoid product for use within the scope of the practice of veterinary medicine without a retail license issued by the alcoholic beverage commission. - Amends TCA Title 57, Chapter 7 and Title 63, Chapter 12.",
+   "subjects": [
+    "Veterinarians"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Mark Pody",
+     "party": "R",
+     "district": "SD-017",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0022.pdf",
+   "fiscal_url": ""
+  },
+  "2169307": {
+   "bill_id": 2169307,
+   "change_hash": "637ce49c4cfb9b7231af63b687e5602d",
+   "number": "SB0020",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 54, Chapter 7, relative to assistance between county road departments.",
+   "description": "As introduced, authorizes a chief administrative officer of a county road department, during a period of a state of emergency, to request the assistance of a chief administrative officer in a contiguous county for purposes of removing debris or repairing or replacing county roads and bridges or road materials, vehicles, equipment, or machinery. - Amends TCA Title 54, Chapter 7.",
+   "subjects": [
+    "Highways, Roads and Bridges"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0020.pdf",
+   "fiscal_url": ""
+  },
+  "2169317": {
+   "bill_id": 2169317,
+   "change_hash": "3d9173e4e5d76212c0e7f0be82497f50",
+   "number": "HB0041",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 17, Chapter 5 and Title 36, relative to marriage.",
+   "description": "As introduced, prohibits a county clerk from issuing a marriage license unless the application includes the name of a male contracting party and a female contracting party; states that private citizens and organizations are not required to recognize a marriage between individuals of the same sex; prohibits the board of professional responsibility from disciplining an attorney for declining to officiate a marriage between two persons of the same sex. - Amends TCA Title 17, Chapter 5 and Title 36.",
+   "subjects": [
+    "Marriage"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Gino Bulso",
+     "party": "R",
+     "district": "HD-061",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0041.pdf",
+   "fiscal_url": ""
+  },
+  "2169325": {
+   "bill_id": 2169325,
+   "change_hash": "2e0f5c03d93f0fa9b9df6afb40402553",
+   "number": "SB0024",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 7, Chapter 70 and Title 68, Chapter 211, relative to approval for data centers.",
+   "description": "As introduced, prohibits the construction of a new data center until the plans for the data center have been submitted to and approved by the affected local governmental entities; authorizes persons affected by the location of a data center to request the affected local governmental entity to hold a public hearing on any proposed new construction prior to its approval. - Amends TCA Title 7, Chapter 70 and Title 68, Chapter 211.",
+   "subjects": [
+    "Local Government, General"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Heidi Campbell",
+     "party": "D",
+     "district": "SD-020",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0024.pdf",
+   "fiscal_url": ""
+  },
+  "2169332": {
+   "bill_id": 2169332,
+   "change_hash": "c5a4a8d0aecfc2b5416cb988be5e19cd",
+   "number": "SB0023",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 56; Title 63; Title 68 and Title 71, relative to screening for maternal postpartum depression.",
+   "description": "As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare health benefit plan to provide coverage and benefits to an infant for postpartum depression screening of the infant's mother during well-child visits; authorizes the commissioner of finance and administration to seek any necessary federal waivers, approvals, or funding to implement the new coverage. - Amends TCA Title 4; Title 56; Title 63; Title 68 and Title 71.",
+   "subjects": [
+    "TennCare"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "London Lamar",
+     "party": "D",
+     "district": "SD-033",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0023.pdf",
+   "fiscal_url": ""
+  },
+  "2169338": {
+   "bill_id": 2169338,
+   "change_hash": "4b13d3a85dcde6b6e7236f89e22b5a92",
+   "number": "SB0026",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to virtual schools.",
+   "description": "As introduced, prohibits an LEA from enrolling full-time students in a virtual school established by the LEA if the student resides outside the geographic boundaries of the LEA; requires an LEA that has established a virtual school to notify in writing the parents and legal guardians of full-time virtual school students of the prohibition and to inform them of the other educational options available to their student. - Amends TCA Title 49.",
+   "subjects": [
+    "Local Education Agencies"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Bill Powers",
+     "party": "R",
+     "district": "SD-022",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0026.pdf",
+   "fiscal_url": ""
+  },
+  "2169353": {
+   "bill_id": 2169353,
+   "change_hash": "af891cc4a9596f71004524b11b2545f5",
+   "number": "SB0028",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to school counselors.",
+   "description": "As introduced, requires the department to allocate to each local education agency sufficient funds for the LEA to employ one full-time licensed professional school counselor at each high school in the LEA that enrolls at least 600 students in grades 10 through 12; requires each LEA to employ one full-time licensed professional school counselor at each high school for which the LEA receives such funding from the department. - Amends TCA Title 49.",
+   "subjects": [
+    "Education, Dept. of"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0028.pdf",
+   "fiscal_url": ""
+  },
+  "2169374": {
+   "bill_id": 2169374,
+   "change_hash": "52c4b7f149c6efbe903f2a7f256f48a7",
+   "number": "HB0042",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 12, relative to organized crime.",
+   "description": "As introduced, prohibits an organization that uses the mail, an express company, or a common carrier to delivery an article, thing, or drug designed, adapted, or intended to produce an elective abortion from operating in this state; creates a civil action to enforce the prohibition, which may only be brought by a qui tam relator on behalf of the state with the state retaining no interest in the claim. - Amends TCA Title 39, Chapter 12.",
+   "subjects": [
+    "Abortion"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Gino Bulso",
+     "party": "R",
+     "district": "HD-061",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0042.pdf",
+   "fiscal_url": ""
+  },
+  "2169380": {
+   "bill_id": 2169380,
+   "change_hash": "fdb48d0120ee7214cd9f8a9cd622d8d0",
+   "number": "SB0027",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, relative to criminal offenses.",
+   "description": "As introduced, decreases from 150 grams to 50 grams or more the amount of any substance containing fentanyl, carfentanil, remifentanil, alfentanil, thiafentanil, or any fentanyl derivative or analogue that is punished as a Class A felony for the knowing manufacture, delivery, or sale of the substance, or possession with intent to manufacture, deliver, or sell the substance. - Amends TCA Title 39, Chapter 17.",
+   "subjects": [
+    "Controlled Substances"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Adam Lowe",
+     "party": "R",
+     "district": "SD-001",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0027.pdf",
+   "fiscal_url": ""
+  },
+  "2169389": {
+   "bill_id": 2169389,
+   "change_hash": "b457fcba636f6871f2169a835a8ba5ec",
+   "number": "SB0025",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 9; Title 54; Title 55 and Title 67, relative to the allocation of sales tax revenue for the highway fund.",
+   "description": "As introduced, allocates all revenue generated from the state sales tax on retail sales of new or used motor vehicles in excess of base tax revenues to the state highway fund. - Amends TCA Title 9; Title 54; Title 55 and Title 67.",
+   "subjects": [
+    "Taxes, Sales"
+   ],
+   "status": 1,
+   "introduced": "2026-12-16",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-16",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Mark Pody",
+     "party": "R",
+     "district": "SD-017",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0025.pdf",
    "fiscal_url": ""
   }
  }
