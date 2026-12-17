@@ -2198,6 +2198,66 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0025.pdf",
    "fiscal_url": ""
+  },
+  "2169829": {
+   "bill_id": 2169829,
+   "change_hash": "9d6dab1913cae89ad86b59b2533ffd27",
+   "number": "SB0029",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales tax exemptions.",
+   "description": "As introduced, exempts from the sales and use tax the sale of services and tangible personal property by the University of Tennessee extension, the University of Tennessee Institute of Public Services, and the Tennessee State University cooperative extension program. - Amends TCA Title 67, Chapter 6.",
+   "subjects": [
+    "Taxes, Sales"
+   ],
+   "status": 1,
+   "introduced": "2026-12-17",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-17",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Becky Massey",
+     "party": "R",
+     "district": "SD-006",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/SB0029.pdf",
+   "fiscal_url": ""
+  },
+  "2169886": {
+   "bill_id": 2169886,
+   "change_hash": "267c268973f64821f71944d5fa7083a8",
+   "number": "HB0043",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 33; Title 36; Title 39 and Title 40, relative to domestic assault.",
+   "description": "As introduced, creates a new offense of aggravated domestic assault, which is committed when a person commits an aggravated assault against a domestic abuse victim. - Amends TCA Title 33; Title 36; Title 39 and Title 40.",
+   "subjects": [
+    "Domestic Violence"
+   ],
+   "status": 1,
+   "introduced": "2026-12-17",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-17",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Tandy Darby",
+     "party": "R",
+     "district": "HD-076",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0043.pdf",
+   "fiscal_url": ""
   }
  }
 }
