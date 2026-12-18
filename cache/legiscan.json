@@ -2258,6 +2258,96 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0043.pdf",
    "fiscal_url": ""
+  },
+  "2170033": {
+   "bill_id": 2170033,
+   "change_hash": "2cb09020355cd2e1a8ba926b85941ae5",
+   "number": "HB0045",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to credit recovery in high schools.",
+   "description": "As introduced, establishes minimum standards for credit recovery courses offered to public high school students; requires the office of research and education accountability in the office of the comptroller of the treasury to conduct a study of credit recovery practices in this state. - Amends TCA Title 49.",
+   "subjects": [
+    "Education"
+   ],
+   "status": 1,
+   "introduced": "2026-12-17",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-17",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Scott Cepicky",
+     "party": "R",
+     "district": "HD-064",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0045.pdf",
+   "fiscal_url": ""
+  },
+  "2170185": {
+   "bill_id": 2170185,
+   "change_hash": "5edeab02aae69c68b7969d46b4274a3a",
+   "number": "HB0044",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 66, Chapter 27 and Title 67, Chapter 5, relative to property taxes.",
+   "description": "As introduced, requires separate parcels of real property established under a horizontal property regime that are separately deeded, capable of being sold independently, containing not more than one rental or dwelling unit per parcel, and are used or held exclusively for residential dwelling purposes to be classified as residential property for taxation purposes. - Amends TCA Title 66, Chapter 27 and Title 67, Chapter 5.",
+   "subjects": [
+    "Taxes, Real Property"
+   ],
+   "status": 1,
+   "introduced": "2026-12-17",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-17",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Charlie Baum",
+     "party": "R",
+     "district": "HD-037",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0044.pdf",
+   "fiscal_url": ""
+  },
+  "2170419": {
+   "bill_id": 2170419,
+   "change_hash": "8410a6775c1a5fdea29703c418ff8965",
+   "number": "HB0046",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to education.",
+   "description": "As introduced, deletes an antiquated section that required the Howard H. Baker Jr. Center for Public Policy at the University of Tennessee to, by December 15, 2014, perform a study on the economic feasibility of creating and utilizing a statewide comprehensive energy policy and submit its final report to the energy task force of the house of representatives. - Amends TCA Title 49.",
+   "subjects": [
+    "Education"
+   ],
+   "status": 1,
+   "introduced": "2026-12-17",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-17",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "William Slater",
+     "party": "R",
+     "district": "HD-035",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0046.pdf",
+   "fiscal_url": ""
   }
  }
 }
