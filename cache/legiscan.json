@@ -2528,6 +2528,66 @@
    "hearings": [],
    "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0047.pdf",
    "fiscal_url": ""
+  },
+  "2171080": {
+   "bill_id": 2171080,
+   "change_hash": "b59a03956e28fee7ea0022dd8fe53d83",
+   "number": "HB0049",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 13, Part 5, relative to grooming.",
+   "description": "As introduced, clarifies that the criminal offense of grooming a minor while in a position of trust applies when the person engages in a course of grooming conduct with intent to cause the minor to engage in simulated sexual activity that is patently offensive. - Amends TCA Title 39, Chapter 13, Part 5.",
+   "subjects": [
+    "Sexual Offenses"
+   ],
+   "status": 1,
+   "introduced": "2026-12-22",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-22",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Jody Barrett",
+     "party": "R",
+     "district": "HD-069",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0049.pdf",
+   "fiscal_url": ""
+  },
+  "2171107": {
+   "bill_id": 2171107,
+   "change_hash": "95e58cf1a69ed707ccff0100372ab72f",
+   "number": "HB0048",
+   "title": "AN ACT to amend Tennessee Code Annotated, Title 39; Title 40 and Title 52, relative to grooming.",
+   "description": "As introduced, expands the offense of grooming to include grooming a vulnerable adult; classifies grooming a vulnerable adult as a Class A misdemeanor or Class D felony. - Amends TCA Title 39; Title 40 and Title 52.",
+   "subjects": [
+    "Sexual Offenses"
+   ],
+   "status": 1,
+   "introduced": "2026-12-22",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-22",
+   "in_committee": false,
+   "signed": false,
+   "committee": "",
+   "sponsors": [
+    {
+     "name": "Jody Barrett",
+     "party": "R",
+     "district": "HD-069",
+     "type": 1,
+     "order": 1
+    }
+   ],
+   "same_as": "",
+   "hearings": [],
+   "text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0048.pdf",
+   "fiscal_url": ""
   }
  }
 }
