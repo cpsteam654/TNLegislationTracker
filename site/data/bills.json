@@ -1,6 +1,43 @@
 {
  "rows": [
   {
+   "key": "HB0052",
+   "house_bill": "HB 52",
+   "senate_bill": "",
+   "bill_numbers": "HB 52",
+   "title": "Increases from $175,000 to $350,000 the amount of reimbursement paid on a property that certain…",
+   "subject": "Taxes, Real Property",
+   "summary": "As introduced, increases from $175,000 to $350,000 the amount of reimbursement paid on a property that certain disabled veterans owned and used as the disabled veteran's residence for all or part of the local property taxes paid in a given tax year on that property. - Amends TCA Title 67, Chapter 5.",
+   "caption": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 5, relative to property taxes.",
+   "topics": "Taxes & revenue",
+   "primary_topic": "Taxes & revenue",
+   "cps_focus": "",
+   "cps_note": "",
+   "house_sponsor": "",
+   "house_sponsor_id": "",
+   "house_party": "",
+   "house_cosponsors": "",
+   "house_cosponsor_ids": "",
+   "senate_sponsor": "",
+   "senate_sponsor_id": "",
+   "senate_party": "",
+   "sponsor_party": "Republican",
+   "companion": "No Senate companion yet",
+   "status": "Filed for introduction",
+   "stage": "Filed",
+   "filed_date": "2026-12-23",
+   "last_action": "Filed for introduction",
+   "last_action_date": "2026-12-23",
+   "fiscal_note": "Not yet available",
+   "house_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0052&ga=115",
+   "senate_url": "",
+   "bill_text_url": "https://www.capitol.tn.gov/Bills/115/Bill/HB0052.pdf",
+   "hearing_committee": "",
+   "hearing_date": "",
+   "hearing_time": "",
+   "hearing_room": ""
+  },
+  {
    "key": "HB0048",
    "house_bill": "HB 48",
    "senate_bill": "",
@@ -2857,7 +2894,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-23T03:16:33.442Z"
+   "value": "2026-12-23T20:36:41.782Z"
   }
  ]
 }
