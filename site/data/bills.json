@@ -13,9 +13,9 @@
    "primary_topic": "Taxes & revenue",
    "cps_focus": "",
    "cps_note": "",
-   "house_sponsor": "",
-   "house_sponsor_id": "",
-   "house_party": "",
+   "house_sponsor": "Brett Giannini",
+   "house_sponsor_id": "H81",
+   "house_party": "R",
    "house_cosponsors": "",
    "house_cosponsor_ids": "",
    "senate_sponsor": "",
@@ -2894,7 +2894,7 @@
   },
   {
    "label": "Updated",
-   "value": "2026-12-28T02:46:30.109Z"
+   "value": "2026-12-29T00:09:18.846Z"
   }
  ]
 }
