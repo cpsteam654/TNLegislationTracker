@@ -4,8 +4,8 @@
    "id": "latest",
    "status": "ok",
    "message": "0 new and 0 updated bills",
-   "last_success": "2027-01-01T03:44:34.682Z",
-   "last_run": "2027-01-01T03:44:34.682Z",
+   "last_success": "2027-01-01T21:40:15.021Z",
+   "last_run": "2027-01-01T21:40:15.021Z",
    "new_bills": 0,
    "updated_bills": 0,
    "queries": 2
